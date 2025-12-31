@@ -3,51 +3,53 @@
  * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
  */
 
-import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const primaryPink = '#FF4D8D';
+const lightPink = '#FFF0F5';
+const fertileBlue = '#4AB9E6';
+const ovulationPurple = '#9075D8';
+const darkNavy = '#1E1E2D';
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: '#2D3436',
+    subtext: '#8E8E93',
+    background: '#FFF8FA',
+    card: '#FFFFFF',
+    border: '#F2F2F7',
+    tint: primaryPink,
+    icon: '#A0A0A0',
+    tabIconDefault: '#A0A0A0',
+    tabIconSelected: primaryPink,
+    primary: primaryPink,
+    secondary: fertileBlue,
+    tertiary: ovulationPurple,
+    accent: lightPink,
+    dark: darkNavy,
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: '#FFFFFF',
+    subtext: '#A0A0A0',
+    background: '#0F0F1E',
+    card: '#1E1E2D',
+    border: '#2C2C3E',
+    tint: primaryPink,
+    icon: '#808080',
+    tabIconDefault: '#808080',
+    tabIconSelected: primaryPink,
+    primary: primaryPink,
+    secondary: fertileBlue,
+    tertiary: ovulationPurple,
+    accent: '#2D1F24',
+    dark: '#FFFFFF', // In dark mode, 'dark' should probably be light text
   },
 };
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+export const Fonts = {
+  regular: 'PlusJakartaSans_400Regular',
+  medium: 'PlusJakartaSans_600SemiBold',
+  bold: 'PlusJakartaSans_700Bold',
+  extraBold: 'PlusJakartaSans_800ExtraBold',
+  serif: 'Fraunces_700Bold',
+  serifBlack: 'Fraunces_900Black',
+};
